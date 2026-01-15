@@ -1,0 +1,99 @@
+/* ===== FULL SCREEN BASE ===== */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.rake-container {
+  min-height: 100vh;          /* Full screen height */
+  width: 100vw;               /* Full screen width */
+  padding: 20px;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* ===== TITLE ===== */
+.title {
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: black;
+  margin-right: 1590px;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-left: 1000px;
+    
+}
+
+.th{
+    color: black;
+}
+
+/* ===== FILTER BAR ===== */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters label {
+  font-size: 12px;
+  display: block;
+}
+
+.filters input {
+  padding: 6px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  border-radius: 4px;
+}
+
+.search {
+  background: #1f8f4d;
+}
+
+.hide {
+  background: #17b6d4;
+}
+
+.download {
+  background: #1f8f4d;
+}
+
+/* ===== TABLE ===== */
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.summary-table th,
+.summary-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.summary-table th {
+  background: #f4f4f4;
+}
+
+/* ===== CHART CONTAINER ===== */
+.chart-box {
+  width: 100%;
+  height: calc(100vh - 350px); /* Remaining height after header + table */
+}
